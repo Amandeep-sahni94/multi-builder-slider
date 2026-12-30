@@ -1,0 +1,51 @@
+/* Editor UI tweaks */
+.parent-tab-panel .active-tab {
+	border-bottom: 2px solid;
+}
+.components-button-group.dup-delete-media {
+	margin-top: 5px;
+}
+.components-panel__body .components-panel__body-toggle {
+	border: 3px solid #f3f3f3;
+	padding: 12px;
+}
+.slides-list-body.is-opened {
+	border: 3px solid #f3f3f3;
+}
+.components-panel__body .add_newslide {
+	margin-top: 5px;
+	text-align: center;
+}
+
+/* Editor-only overrides; the rest comes from style.css. */
+.wp-block-all-in-one-slider-all-in-one-slider-block {
+	background-color: #141414;
+}
+.wp-block-all-in-one-slider-all-in-one-slider-block .swiper-container-wraper {
+	position: absolute;
+	top: 50%;
+}
+.wp-block-all-in-one-slider-all-in-one-slider-block .aios-navigation-pagi-wrap {
+	margin: 0;
+}
+.wp-block-all-in-one-slider-all-in-one-slider-block .aios-navigation-wrap {
+	height: 220px;
+	align-items: flex-end;
+}
+
+/* Design template picker */
+.mbs-template-help,
+.mbs-template-description {
+	margin: 0 0 8px;
+	color: #757575;
+	font-size: 12px;
+}
+.mbs-template-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+.mbs-template-list .components-button {
+	justify-content: center;
+}
